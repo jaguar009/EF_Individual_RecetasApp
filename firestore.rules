@@ -1,0 +1,19 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /favorites/{id} {
+      allow read: if true;
+      allow create: if valid(request.resource.data);
+      allow update, delete: if false;
+
+      function valid(d) {
+        return d.keys().hasOnly(['recipeId','name','category','imageURL','addedAt'])
+          && d.recipeId is string && d.recipeId.matches('[0-9]{1,20}')
+          && d.name is string && d.name.size() > 0 && d.name.size() <= 200
+          && d.category is string && d.category.size() > 0 && d.category.size() <= 100
+          && (!('imageURL' in d) || (d.imageURL is string && d.imageURL.matches('https://www[.]themealdb[.]com/images/.*')))
+          && d.addedAt is timestamp;
+      }
+    }
+  }
+}
