@@ -1,7 +1,5 @@
 # RecetasApp · Evaluación final
 
-Desarrollo de Aplicaciones Móviles II · Cibertec · Aula 1
-
 ## Integrantes
 
 
