@@ -15,7 +15,7 @@ Abre RecetasApp.xcodeproj con Xcode 16 o posterior. Espera a que se resuelva Fir
 
 ## Uso
 
-Recetas busca inicialmente «chicken» en TheMealDB. Escribe otro término en inglés y pulsa Buscar. Abre la ficha para consultar ingredientes y preparación. Al agregar una receta, verifica que el botón cambie a "En favoritas" y que aparezca primero en Mis favoritas.
+Recetas busca inicialmente "chicken" en TheMealDB. Escribe otro término en inglés y pulsa Buscar. Abre la ficha para consultar ingredientes y preparación. Al agregar una receta, verifica que el botón cambie a "En favoritas" y que aparezca primero en Mis favoritas.
 
 ## Arquitectura
 
